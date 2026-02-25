@@ -1,0 +1,5 @@
+{
+  "name": "SmartBin Driver Dashboard",
+  "description": "A real-time monitoring dashboard for waste management drivers to track and collect smart bins.",
+  "requestFramePermissions": ["geolocation"]
+}
